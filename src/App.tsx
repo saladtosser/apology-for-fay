@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react'
 import { PixelWindow } from './components/PixelWindow'
 import { Comparison } from './components/Comparison'
 import { ForgivenessButton } from './components/ForgivenessButton'
@@ -40,6 +41,7 @@ function App() {
       <footer style={{ textAlign: 'center', marginTop: '50px', fontSize: '14px', color: '#666' }}>
         <p>Made with love (and regret) for Fay ✨</p>
       </footer>
+      <Analytics />
     </>
   )
 }
